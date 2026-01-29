@@ -1,0 +1,58 @@
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+/* 1️⃣ Reset – removes default margins/paddings */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2️⃣ Base page styling */
+html {
+  font-size: 16px;               /* 1rem = 16px */
+}
+body {
+  font-family: 'Outfit', sans-serif;   /* use the font from the design */
+  background: hsl(212, 45%, 89%);      /* light gray background */
+  color: hsl(218, 44%, 22%);           /* dark‑gray text */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;                   /* full‑height viewport */
+}
+
+/* 3️⃣ Container to centre the card */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 4️⃣ Card layout – will be refined later */
+.card {
+  background: hsl(0, 0%, 100%);        /* white */
+  border-radius: 1rem;
+  padding: 1.5rem;
+  max-width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,.1);
+}
+
+/* 5️⃣ Image – make it responsive */
+.qr-img {
+  width: 100%;
+  border-radius: .5rem;
+}
+
+/* 6️⃣ Typography */
+.card h1 {
+  font-size: 1.25rem;
+  margin: 1rem 0 .5rem;
+}
+.card p {
+  font-size: .875rem;
+  line-height: 1.5;
+}
