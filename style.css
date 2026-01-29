@@ -1,28 +1,21 @@
 
 
-/* 1️⃣ Reset – removes default margins/paddings 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-} */
-
-
 html {
-  font-size: 16px;               /* 1rem = 16px */
+  font-size: 15px; 
+           
 }
+
 body {
-  font-family: 'Outfit', sans-serif;   /* use the font from the design */
-  background: hsl(212, 45%, 89%);      /* light gray background */
-  color: hsl(218, 44%, 22%);           /* dark‑gray text */
+  font-family: 'Outfit', sans-serif;   
+  background: hsl(212, 45%, 89%);      
+  color: hsl(218, 44%, 22%);          
   display: flex;
   flex-direction: column;     
-  min-height: 100vh;            /* full‑height viewport */
+  min-height: 100vh; 
+  margin: 0 auto;    
+  max-width: 1440px;   
 }
 
-/* 3️⃣ Container to centre the card */
 .qr-c {
   flex: 1;
   display: flex;
@@ -31,23 +24,20 @@ body {
   padding: 1rem;
 }
 
-/* 4️⃣ Card layout – will be refined later */
 .card {
-  background: hsl(0, 0%, 100%);        /* white */
+  background: hsl(0, 0%, 100%);        
   border-radius: 1rem;
   padding: 1.5rem;
-  max-width: 320px;
+  max-width: 250px;
   text-align: center;
   box-shadow: 0 10px 20px rgba(0,0,0,.1);
 }
 
-/* 5️⃣ Image – make it responsive */
 .qr-img {
   width: 100%;
   border-radius: .5rem;
 }
 
-/* 6️⃣ Typography */
 .card h5 {
   font-size: 1.25rem;
   margin: 1rem 0 .5rem;
@@ -57,18 +47,16 @@ body {
   line-height: 1.5;
 }
 
-/*.attribution { font-size: 11px; text-align: center;}
-.attribution a { color: hsl(228, 45%, 44%); } */
 
 .attribution {
   padding: 1.5rem 1rem;
   text-align: center;
   font-size: 0.875rem; /* 14px */
-  color: hsl(216, 15%, 48%);
+  color: hsl(228, 45%, 44%);
 }
 
 .attribution a {
-  color: hsl(218, 44%, 22%);
+  color: hsl(218, 34%, 25%);
   text-decoration: none;
   font-weight: 700;
   transition: color 0.2s ease;
